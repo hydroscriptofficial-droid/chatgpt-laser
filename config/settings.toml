@@ -1,0 +1,16 @@
+[agent]
+name = "DOT AI AGENT"
+version = "0.0.1"
+mode = "safe_demo"
+max_steps_per_task = 20
+
+[resources]
+thermal_soft_limit_c = 50
+thermal_resume_c = 45
+cpu_soft_limit_percent = 85
+ram_soft_limit_percent = 85
+
+[security]
+require_approval_for_external_actions = true
+require_approval_for_destructive_actions = true
+accessibility_enabled = false

@@ -1,0 +1,23 @@
+[browser]
+user_agent = "DOT-AI-Agent/0.1.0 (+public-web-reader)"
+timeout_seconds = 15
+max_download_bytes = 3145728
+max_redirects = 5
+max_search_results = 10
+max_history_entries = 500
+summary_sentences = 5
+
+[security]
+allow_only_http_https = true
+block_localhost = true
+block_private_networks = true
+block_embedded_credentials = true
+ignore_system_proxy_settings = true
+allow_automatic_form_submission = false
+allow_automatic_file_downloads = false
+allow_automatic_login = false
+
+[features]
+javascript_rendering = false
+browser_window_ui = false
+neural_summarization = false

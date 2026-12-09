@@ -1,0 +1,31 @@
+[browser]
+user_agent = "DOT-AI-Agent/0.1.1 (+public-web-reader)"
+timeout_seconds = 15
+max_download_bytes = 3145728
+max_redirects = 5
+max_search_results = 10
+max_history_entries = 500
+summary_sentences = 12
+max_site_pages = 8
+max_site_depth = 1
+max_site_text_characters = 180000
+max_terminal_output_characters = 120000
+
+[security]
+allow_only_http_https = true
+block_localhost = true
+block_private_networks = true
+block_embedded_credentials = true
+ignore_system_proxy_settings = true
+allow_automatic_form_submission = false
+allow_automatic_file_downloads = false
+allow_automatic_login = false
+site_crawl_same_host_only = true
+
+[features]
+javascript_rendering = false
+browser_window_ui = false
+neural_summarization = false
+full_page_text_output = true
+heading_aware_extraction = true
+same_host_site_crawling = true

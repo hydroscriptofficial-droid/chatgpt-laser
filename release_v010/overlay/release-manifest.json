@@ -1,0 +1,21 @@
+{
+  "project": "DOT AI AGENT",
+  "version": "0.1.0",
+  "release_name": "Browser System",
+  "scope": [
+    "public-web-search",
+    "http-page-loading",
+    "html-reading",
+    "content-extraction",
+    "link-extraction",
+    "extractive-summary",
+    "tabs-and-history",
+    "terminal-browser-interface"
+  ],
+  "not_included": [
+    "x11-window-ui",
+    "autonomous-command-planning",
+    "android-accessibility-control",
+    "neural-reasoning"
+  ]
+}

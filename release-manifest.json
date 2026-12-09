@@ -1,0 +1,24 @@
+{
+  "project": "DOT AI AGENT",
+  "version": "0.1.1",
+  "release_name": "Full Content & Multi-page Browser Reader",
+  "scope": [
+    "public-web-search",
+    "http-page-loading",
+    "heading-aware-html-extraction",
+    "full-page-text-output",
+    "section-based-source-excerpts",
+    "same-host-bounded-site-crawling",
+    "link-extraction",
+    "tabs-and-history",
+    "terminal-browser-interface",
+    "bounded-report-saving"
+  ],
+  "not_included": [
+    "x11-window-ui",
+    "autonomous-command-planning",
+    "android-accessibility-control",
+    "neural-reasoning",
+    "javascript-rendering"
+  ]
+}

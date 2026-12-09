@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+logs/
+*.db
+
+# Secrets and credentials
+.env*
+*.pem
+*.key
+*.token
+*secret*
+*credential*
+.gh-token
