@@ -1,0 +1,369 @@
+===== REALMATTER v0.3.3 VALIDATION =====
+Thu Dec 10 23:25:59 +07 2026
+
+From https://github.com/hydroscriptofficial-droid/REALMATTER
+ * branch            main       -> FETCH_HEAD
+===== CURRENT WORKTREE =====
+ M engine/particles/ParticlePool.cpp
+ M engine/particles/ParticlePool.hpp
+ M tests/test_particle_pool.cpp
+ engine/particles/ParticlePool.cpp | 59 ++++++++++++++++++++++++++++++---------
+ engine/particles/ParticlePool.hpp | 18 ++++++++++++
+ tests/test_particle_pool.cpp      | 50 +++++++++++++++++++++++++++++++++
+ 3 files changed, 114 insertions(+), 13 deletions(-)
+
+===== SOURCE VALIDATION =====
+Source validation: PASS
+CMake project version: 0.3.3
+README: v0.3.3 section verified
+
+===== PATCH VALIDATION =====
+
+===== TOOLCHAIN =====
+cmake version 4.5.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+clang version 21.1.8
+Target: aarch64-unknown-linux-android24
+1.13.2
+
+===== DEBUG BUILD =====
+-- The CXX compiler identification is Clang 21.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /data/data/com.termux/files/usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (2.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /data/data/com.termux/files/home/REALMATTER/build/v0.3.3-debug
+[1/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/core/FixedTimestep.cpp.o
+[2/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/core/Engine.cpp.o
+[3/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/world/Chunk.cpp.o
+[4/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/world/World.cpp.o
+[5/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/particles/ParticlePool.cpp.o
+[6/14] Linking CXX static library librealmatter_core.a
+[7/14] Building CXX object CMakeFiles/realmatter.dir/engine/core/main.cpp.o
+[8/14] Building CXX object CMakeFiles/realmatter_tests.dir/tests/test_engine.cpp.o
+[9/14] Building CXX object CMakeFiles/realmatter_particle_tests.dir/tests/test_particle_pool.cpp.o
+[10/14] Linking CXX executable realmatter
+[11/14] Linking CXX executable realmatter_tests
+[12/14] Linking CXX executable realmatter_particle_tests
+[13/14] Building CXX object CMakeFiles/realmatter_particle_stress_tests.dir/tests/test_particle_pool_stress.cpp.o
+[14/14] Linking CXX executable realmatter_particle_stress_tests
+===== DEBUG CTEST RUN 1/3 =====
+Test project /data/data/com.termux/files/home/REALMATTER/build/v0.3.3-debug
+    Start 1: REALMATTER_Core_Tests
+1/3 Test #1: REALMATTER_Core_Tests ..................   Passed    0.02 sec
+    Start 2: REALMATTER_ParticlePool_Tests
+2/3 Test #2: REALMATTER_ParticlePool_Tests ..........   Passed    0.02 sec
+    Start 3: REALMATTER_ParticlePool_Stress_Tests
+3/3 Test #3: REALMATTER_ParticlePool_Stress_Tests ...   Passed    0.03 sec
+
+100% tests passed out of 3
+
+Total Test time (real) =   0.08 sec
+===== DEBUG CTEST RUN 2/3 =====
+Test project /data/data/com.termux/files/home/REALMATTER/build/v0.3.3-debug
+    Start 1: REALMATTER_Core_Tests
+1/3 Test #1: REALMATTER_Core_Tests ..................   Passed    0.02 sec
+    Start 2: REALMATTER_ParticlePool_Tests
+2/3 Test #2: REALMATTER_ParticlePool_Tests ..........   Passed    0.02 sec
+    Start 3: REALMATTER_ParticlePool_Stress_Tests
+3/3 Test #3: REALMATTER_ParticlePool_Stress_Tests ...   Passed    0.02 sec
+
+100% tests passed out of 3
+
+Total Test time (real) =   0.07 sec
+===== DEBUG CTEST RUN 3/3 =====
+Test project /data/data/com.termux/files/home/REALMATTER/build/v0.3.3-debug
+    Start 1: REALMATTER_Core_Tests
+1/3 Test #1: REALMATTER_Core_Tests ..................   Passed    0.02 sec
+    Start 2: REALMATTER_ParticlePool_Tests
+2/3 Test #2: REALMATTER_ParticlePool_Tests ..........   Passed    0.02 sec
+    Start 3: REALMATTER_ParticlePool_Stress_Tests
+3/3 Test #3: REALMATTER_ParticlePool_Stress_Tests ...   Passed    0.02 sec
+
+100% tests passed out of 3
+
+Total Test time (real) =   0.06 sec
+
+===== RELEASE BUILD =====
+-- The CXX compiler identification is Clang 21.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /data/data/com.termux/files/usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (2.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /data/data/com.termux/files/home/REALMATTER/build/v0.3.3-release
+[1/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/core/Engine.cpp.o
+[2/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/core/FixedTimestep.cpp.o
+[3/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/world/Chunk.cpp.o
+[4/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/world/World.cpp.o
+[5/14] Building CXX object CMakeFiles/realmatter_core.dir/engine/particles/ParticlePool.cpp.o
+[6/14] Linking CXX static library librealmatter_core.a
+[7/14] Building CXX object CMakeFiles/realmatter.dir/engine/core/main.cpp.o
+[8/14] Building CXX object CMakeFiles/realmatter_tests.dir/tests/test_engine.cpp.o
+[9/14] Building CXX object CMakeFiles/realmatter_particle_tests.dir/tests/test_particle_pool.cpp.o
+[10/14] Linking CXX executable realmatter
+[11/14] Linking CXX executable realmatter_tests
+[12/14] Linking CXX executable realmatter_particle_tests
+[13/14] Building CXX object CMakeFiles/realmatter_particle_stress_tests.dir/tests/test_particle_pool_stress.cpp.o
+[14/14] Linking CXX executable realmatter_particle_stress_tests
+Test project /data/data/com.termux/files/home/REALMATTER/build/v0.3.3-release
+    Start 1: REALMATTER_Core_Tests
+1/3 Test #1: REALMATTER_Core_Tests ..................   Passed    0.02 sec
+    Start 2: REALMATTER_ParticlePool_Tests
+2/3 Test #2: REALMATTER_ParticlePool_Tests ..........   Passed    0.02 sec
+    Start 3: REALMATTER_ParticlePool_Stress_Tests
+3/3 Test #3: REALMATTER_ParticlePool_Stress_Tests ...   Passed    0.02 sec
+
+100% tests passed out of 3
+
+Total Test time (real) =   0.07 sec
+
+===== FINAL DIFF =====
+ CMakeLists.txt                    |  2 +-
+ README.md                         | 13 +++++++++
+ engine/particles/ParticlePool.cpp | 59 ++++++++++++++++++++++++++++++---------
+ engine/particles/ParticlePool.hpp | 18 ++++++++++++
+ tests/test_particle_pool.cpp      | 50 +++++++++++++++++++++++++++++++++
+ 5 files changed, 128 insertions(+), 14 deletions(-)
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 2f4d496..df250bb 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1,7 +1,7 @@
+ cmake_minimum_required(VERSION 3.22)
+ 
+ project(REALMATTER
+-    VERSION 0.3.1
++    VERSION 0.3.3
+     LANGUAGES CXX
+ )
+ 
+diff --git a/README.md b/README.md
+index 6008087..b301065 100644
+--- a/README.md
++++ b/README.md
+@@ -95,3 +95,16 @@ The Particle Pool reports:
+ 
+ The estimate covers array payload only. It excludes allocator metadata,
+ vector objects, and memory used by other engine systems.
++
++## Particle Pool v0.3.3 memory budget guard
++
++Implemented:
++- Optional byte budget for ParticlePool construction.
++- Rejects a capacity when its estimated payload exceeds the budget.
++- Rejects payload-size arithmetic overflow before allocation.
++- Preserves the original constructor for existing callers.
++- Tests below-budget, exact-budget, and overflow cases.
++
++The budget applies to estimated array payload, not exact process RAM.
++Allocator metadata, vector objects, allocator over-allocation, and other
++engine systems are outside this estimate.
+diff --git a/engine/particles/ParticlePool.cpp b/engine/particles/ParticlePool.cpp
+index 545b050..d302c66 100644
+--- a/engine/particles/ParticlePool.cpp
++++ b/engine/particles/ParticlePool.cpp
+@@ -6,7 +6,16 @@
+ 
+ namespace realmatter {
+ 
+-ParticlePool::ParticlePool(std::size_t capacity) {
++ParticlePool::ParticlePool(std::size_t capacity)
++    : ParticlePool(
++          capacity,
++          std::numeric_limits<std::size_t>::max()
++      ) {}
++
++ParticlePool::ParticlePool(
++    std::size_t capacity,
++    std::size_t memory_budget_bytes
++) {
+     if (capacity == 0 ||
+         capacity > std::numeric_limits<std::uint32_t>::max()) {
+         throw std::invalid_argument(
+@@ -14,6 +23,20 @@ ParticlePool::ParticlePool(std::size_t capacity) {
+         );
+     }
+ 
++    std::size_t required_bytes = 0;
++
++    if (!calculatePayloadBytes(capacity, required_bytes)) {
++        throw std::length_error(
++            "ParticlePool memory estimate overflow"
++        );
++    }
++
++    if (required_bytes > memory_budget_bytes) {
++        throw std::length_error(
++            "ParticlePool exceeds memory budget"
++        );
++    }
++
+     x_.resize(capacity, 0.0f);
+     y_.resize(capacity, 0.0f);
+     velocity_x_.resize(capacity, 0.0f);
+@@ -168,27 +191,37 @@ bool ParticlePool::validHandle(ParticleHandle handle) const {
+            generation_[handle.index] == handle.generation;
+ }
+ 
+-ParticlePoolStats ParticlePool::stats() const {
++bool ParticlePool::calculatePayloadBytes(
++    std::size_t capacity,
++    std::size_t& output_bytes
++) noexcept {
++    output_bytes = 0;
++
+     constexpr std::size_t bytes_per_slot =
+-        sizeof(float) * 5 +
+-        sizeof(std::uint32_t) +
+-        sizeof(std::uint64_t) +
+-        sizeof(std::uint8_t) +
+-        sizeof(std::uint32_t);
++        bytesPerParticleSlot();
+ 
++    if (capacity >
++        std::numeric_limits<std::size_t>::max() / bytes_per_slot) {
++        return false;
++    }
++
++    output_bytes = capacity * bytes_per_slot;
++    return true;
++}
++
++ParticlePoolStats ParticlePool::stats() const {
+     const std::size_t capacity = active_.size();
++    std::size_t estimated_bytes = 0;
+ 
+-    const std::size_t estimated_bytes =
+-        capacity > std::numeric_limits<std::size_t>::max()
+-                       / bytes_per_slot
+-            ? std::numeric_limits<std::size_t>::max()
+-            : capacity * bytes_per_slot;
++    if (!calculatePayloadBytes(capacity, estimated_bytes)) {
++        estimated_bytes = std::numeric_limits<std::size_t>::max();
++    }
+ 
+     return ParticlePoolStats{
+         capacity,
+         active_count_,
+         free_indices_.size(),
+-        bytes_per_slot,
++        bytesPerParticleSlot(),
+         estimated_bytes
+     };
+ }
+diff --git a/engine/particles/ParticlePool.hpp b/engine/particles/ParticlePool.hpp
+index 0d8feb8..751a9a7 100644
+--- a/engine/particles/ParticlePool.hpp
++++ b/engine/particles/ParticlePool.hpp
+@@ -33,6 +33,24 @@ class ParticlePool {
+ public:
+     explicit ParticlePool(std::size_t capacity);
+ 
++    ParticlePool(
++        std::size_t capacity,
++        std::size_t memory_budget_bytes
++    );
++
++    static constexpr std::size_t bytesPerParticleSlot() noexcept {
++        return sizeof(float) * 5 +
++               sizeof(std::uint32_t) +
++               sizeof(std::uint64_t) +
++               sizeof(std::uint8_t) +
++               sizeof(std::uint32_t);
++    }
++
++    static bool calculatePayloadBytes(
++        std::size_t capacity,
++        std::size_t& output_bytes
++    ) noexcept;
++
+     std::optional<ParticleHandle> create(
+         float x,
+         float y,
+diff --git a/tests/test_particle_pool.cpp b/tests/test_particle_pool.cpp
+index e789cad..f5cc317 100644
+--- a/tests/test_particle_pool.cpp
++++ b/tests/test_particle_pool.cpp
+@@ -41,6 +41,54 @@ void testMemoryAccounting() {
+     );
+ }
+ 
++void testMemoryBudgetGuard() {
++    bool rejected_below_budget = false;
++    bool accepted_exact_budget = false;
++
++    try {
++        realmatter::ParticlePool pool(4, 147);
++    } catch (const std::length_error&) {
++        rejected_below_budget = true;
++    }
++
++    try {
++        realmatter::ParticlePool pool(4, 148);
++        accepted_exact_budget = pool.stats().capacity == 4;
++    } catch (...) {
++        accepted_exact_budget = false;
++    }
++
++    check(
++        rejected_below_budget && accepted_exact_budget,
++        "Memory budget rejects insufficient budget and accepts exact budget"
++    );
++}
++
++void testPayloadByteCalculation() {
++    std::size_t bytes = 999;
++
++    const bool valid =
++        realmatter::ParticlePool::calculatePayloadBytes(4096, bytes);
++
++    check(
++        valid && bytes == 4096u * 37u,
++        "Payload byte calculation for 4096 slots"
++    );
++
++    bytes = 999;
++
++    const bool overflow =
++        realmatter::ParticlePool::calculatePayloadBytes(
++            std::numeric_limits<std::size_t>::max(),
++            bytes
++        );
++
++    check(
++        !overflow && bytes == 0,
++        "Payload byte calculation safely rejects overflow"
++    );
++}
++
+ void testCreateAndRead() {
+     realmatter::ParticlePool pool(4);
+ 
+@@ -223,6 +271,8 @@ int main() {
+ 
+     testInitialCapacity();
+     testMemoryAccounting();
++    testMemoryBudgetGuard();
++    testPayloadByteCalculation();
+     testCreateAndRead();
+     testCapacityLimit();
+     testInvalidCreation();
+
+===== RELEASE DECISION =====
+[main 21cad90] Add particle pool memory budget guard
+ 5 files changed, 128 insertions(+), 14 deletions(-)
+To https://github.com/hydroscriptofficial-droid/REALMATTER.git
+   eca1ea0..21cad90  main -> main
+
+===== FINAL STATUS =====
+21cad90 Add particle pool memory budget guard
+VALIDATION_STATUS=0
+
+===== UPLOAD DEBUG REPORT =====
